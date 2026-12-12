@@ -3,8 +3,6 @@
 A clean, zero-dependency, **100% offline-ready 75-ball Bingo Caller web app** built for live bingo halls, classrooms, family game nights, and projector/second-screen setups.
 
 > **Live Demo:** https://mor3luck.github.io/bingo-caller-offline/
->
-> **Presentation / Second Screen Mode:** https://mor3luck.github.io/bingo-caller-offline/?display=1
 
 ---
 
