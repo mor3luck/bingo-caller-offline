@@ -1,4 +1,4 @@
-# Bingo Caller — Offline Hall Edition
+# Bingo Caller - Offline Hall Edition
 
 A clean, zero-dependency, **100% offline-ready 75-ball Bingo Caller web app** built for live bingo halls, classrooms, family game nights, and projector/second-screen setups.
 
